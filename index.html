@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Inter:wght@300;400;500&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    h1, h2 { font-family: 'Playfair Display', serif; }
+  </style>
+</head>
+
+<body class="bg-[#f7f7f7] text-gray-900">
+
+  <!-- BLACK UPPER SECTION -->
+  <header class="bg-black border-b border-neutral-800">
+    <div class="max-w-7xl mx-auto px-6 py-20">
+      <h1 class="text-4xl md:text-5xl font-semibold tracking-tight text-white">
+        Contact Us
+      </h1>
+      <p class="mt-6 text-lg text-gray-400 max-w-2xl">
+        We partner with leaders to solve complex challenges and drive lasting impact.
+      </p>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="max-w-7xl mx-auto px-6 py-24 grid lg:grid-cols-2 gap-20">
+
+    <!-- Office Information -->
+    <section>
+      <h2 class="text-2xl font-medium mb-8">
+        Nairobi Office
+      </h2>
+
+      <div class="space-y-6 text-gray-700 leading-relaxed">
+        <p>
+          2nd Floor, Placeholder Building<br />
+          Business District Road<br />
+          Nairobi, Kenya
+        </p>
+
+        <p>
+          <span class="font-medium text-gray-900">Phone</span><br />
+          +254 700 000 000
+        </p>
+
+        <p>
+          <span class="font-medium text-gray-900">Office Hours</span><br />
+          Monday – Friday<br />
+          8:30 AM – 5:00 PM
+        </p>
+      </div>
+
+      <!-- Iframe Map -->
+      <div class="mt-14 border border-gray-200 rounded-md overflow-hidden">
+        <iframe
+          src="https://www.google.com/maps?q=Nairobi,Kenya&output=embed"
+          class="w-full h-72"
+          loading="lazy"
+        ></iframe>
+      </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="bg-white border border-gray-200 rounded-lg p-12">
+      <h2 class="text-2xl font-medium mb-10">
+        Send an Inquiry
+      </h2>
+
+      <form class="space-y-10">
+
+        <div>
+          <label class="block text-sm font-medium text-gray-600 mb-2">
+            Inquiry Type
+          </label>
+          <select class="w-full border-b border-gray-300 bg-transparent py-2 focus:outline-none focus:border-black">
+            <option>Select an option</option>
+            <option>Client Services</option>
+            <option>Media</option>
+            <option>Careers</option>
+            <option>General</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block text-sm font-medium text-gray-600 mb-2">
+            Full Name
+          </label>
+          <input type="text" class="w-full border-b border-gray-300 bg-transparent py-2 focus:outline-none focus:border-black" />
+        </div>
+
+        <div>
+          <label class="block text-sm font-medium text-gray-600 mb-2">
+            Email Address
+          </label>
+          <input type="email" class="w-full border-b border-gray-300 bg-transparent py-2 focus:outline-none focus:border-black" />
+        </div>
+
+        <div>
+          <label class="block text-sm font-medium text-gray-600 mb-2">
+            Organization
+          </label>
+          <input type="text" class="w-full border-b border-gray-300 bg-transparent py-2 focus:outline-none focus:border-black" />
+        </div>
+
+        <div>
+          <label class="block text-sm font-medium text-gray-600 mb-2">
+            Message
+          </label>
+          <textarea rows="4" class="w-full border-b border-gray-300 bg-transparent py-2 focus:outline-none focus:border-black"></textarea>
+        </div>
+
+        <button
+          type="submit"
+          class="inline-flex items-center justify-center border border-black px-10 py-3 text-sm font-medium hover:bg-black hover:text-white transition"
+        >
+          Submit
+        </button>
+
+      </form>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t border-gray-200 py-8 text-sm text-gray-500 text-center">
+    © 2026 Company Name. All rights reserved.
+  </footer>
+
+</body>
+</html>
